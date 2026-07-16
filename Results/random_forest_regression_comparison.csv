@@ -1,0 +1,8 @@
+Regression Model,MAE Value for Sales,RMSE Value for Sales,MAE Value for Quantity,RMSE Value for Quantity
+Lasso,1.55,2.33,0.9,1.03
+Ridge,0.75,0.97,0.34,0.52
+Light Gradient Boosting,0.46,1.66,0.001,0.011
+Random Forest,0.19,1.79,0.0001,0.006
+XGBoost,0.154,3.13,0.0005,0.004
+Decision Tree,0.013,0.918,3.69,0.006
+Linear Regression,0.0005,0.0014,0.34,0.52

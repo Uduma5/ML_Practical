@@ -1,0 +1,44 @@
+Variables,importance
+Sales,0.46289236170543907
+Order Item Product Price,0.26910968169794763
+Product Price,0.2595672749918331
+Department Name,0.0056306647852439355
+Sales per customer,0.0012925861796072107
+Order Item Total,0.001265208998081302
+Product Name,0.0001323285382673526
+Product Card Id,3.136012132298787e-05
+Product Category Id,2.567872334169412e-05
+Order Item Cardprod Id,2.458775604098013e-05
+Category Id,1.7690611663334693e-05
+Category Name,8.774116378915305e-06
+Order Item Discount,6.831827841271319e-07
+Customer Id,4.5726809393231554e-07
+Order Customer Id,2.5352859070267745e-07
+Customer Zipcode,1.1183932784461658e-07
+Order Item Discount Rate,1.0869223537520048e-07
+Order City,7.85842866937427e-08
+Order State,7.23051165035893e-08
+Customer Full Name,3.637439733979925e-08
+Days for shipment (scheduled),0.0
+Type,0.0
+Days for shipping (real),0.0
+Customer Segment,0.0
+Customer State,0.0
+Customer City,0.0
+Benefit per order,0.0
+Order Region,0.0
+Department Id,0.0
+Market,0.0
+Customer Country,0.0
+fraud,0.0
+order_week_day,0.0
+order_month,0.0
+Shipping Mode,0.0
+Order Id,0.0
+Order Item Id,0.0
+Order Item Profit Ratio,0.0
+Order Profit Per Order,0.0
+Order Country,0.0
+order_year,0.0
+order_hour,0.0
+late_delivery,0.0

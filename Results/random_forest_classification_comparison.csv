@@ -1,0 +1,10 @@
+Classification Model,Accuracy Score for Fraud Detection,Recall Score for Fraud Detection,F1 Score for Fraud Detection,Accuracy Score for Late Delivery,Recall Score for Late Delivery,F1 Score for Late Delivery
+Logistic,97.8,59.4,31.22,98.84,97.94,98.96
+Gaussian Naive Bayes,87.84,16.23,27.92,57.27,56.2,71.95
+Support Vector Machines,97.75,56.89,28.42,98.84,97.94,98.96
+K Nearest Neighbour,97.36,41.9,35.67,80.82,83.45,82.26
+Linear Discriminant Analysis,97.88,56.57,49.2,98.37,97.68,98.52
+Random Forest,98.48,93.18,54.57,98.6,97.52,98.74
+Extra Trees,98.61,98.88,58.6,99.17,98.51,99.25
+XGBoost,98.93,89.89,73.22,99.24,98.65,99.31
+Decision Tree,99.12,82.53,81.0,99.37,99.44,99.42

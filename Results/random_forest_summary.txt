@@ -1,0 +1,49 @@
+============================================================
+RANDOM FOREST MODEL RESULTS SUMMARY
+============================================================
+
+CLASSIFICATION RESULTS:
+----------------------------------------
+Fraud Detection Accuracy: 97.65%
+Fraud Detection Recall: 100.00%
+Fraud Detection F1 Score: 0.47%
+Late Delivery Accuracy: 98.47%
+Late Delivery Recall: 97.29%
+Late Delivery F1 Score: 98.63%
+
+REGRESSION RESULTS:
+----------------------------------------
+Sales Prediction MAE: 0.2026
+Sales Prediction RMSE: 1.8947
+Order Quantity Prediction MAE: 0.0001
+Order Quantity Prediction RMSE: 0.0061
+
+TOP FEATURES:
+----------------------------------------
+Fraud Detection - Top 5 Features:
+  Type: 0.2359
+  Days for shipping (real): 0.1666
+  late_delivery: 0.1548
+  Shipping Mode: 0.0690
+  Days for shipment (scheduled): 0.0379
+
+Late Delivery - Top 5 Features:
+  Days for shipping (real): 0.5410
+  Days for shipment (scheduled): 0.2012
+  Shipping Mode: 0.1886
+  fraud: 0.0334
+  order_hour: 0.0120
+
+Sales Prediction - Top 5 Features:
+  Sales per customer: 0.5132
+  Order Item Total: 0.4569
+  Product Price: 0.0128
+  Order Item Product Price: 0.0070
+  Order Item Discount: 0.0064
+
+Order Quantity Prediction - Top 5 Features:
+  Sales: 0.4629
+  Order Item Product Price: 0.2691
+  Product Price: 0.2596
+  Department Name: 0.0056
+  Sales per customer: 0.0013

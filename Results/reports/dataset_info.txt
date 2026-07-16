@@ -1,0 +1,84 @@
+================================================================================
+DATASET INFORMATION
+================================================================================
+
+Timestamp: 2026-07-15 11:32:50
+Number of rows: 180519
+Number of columns: 53
+
+Column names and data types:
+--------------------------------------------------------------------------------
+Type: str
+Days for shipping (real): int64
+Days for shipment (scheduled): int64
+Benefit per order: float64
+Sales per customer: float64
+Delivery Status: str
+Late_delivery_risk: int64
+Category Id: int64
+Category Name: str
+Customer City: str
+Customer Country: str
+Customer Email: str
+Customer Fname: str
+Customer Id: int64
+Customer Lname: str
+Customer Password: str
+Customer Segment: str
+Customer State: str
+Customer Street: str
+Customer Zipcode: float64
+Department Id: int64
+Department Name: str
+Latitude: float64
+Longitude: float64
+Market: str
+Order City: str
+Order Country: str
+Order Customer Id: int64
+order date (DateOrders): str
+Order Id: int64
+Order Item Cardprod Id: int64
+Order Item Discount: float64
+Order Item Discount Rate: float64
+Order Item Id: int64
+Order Item Product Price: float64
+Order Item Profit Ratio: float64
+Order Item Quantity: int64
+Sales: float64
+Order Item Total: float64
+Order Profit Per Order: float64
+Order Region: str
+Order State: str
+Order Status: str
+Order Zipcode: float64
+Product Card Id: int64
+Product Category Id: int64
+Product Description: float64
+Product Image: str
+Product Name: str
+Product Price: float64
+Product Status: int64
+shipping date (DateOrders): str
+Shipping Mode: str
+
+Missing values per column:
+--------------------------------------------------------------------------------
+Customer Lname: 8 missing values
+Customer Zipcode: 3 missing values
+Order Zipcode: 155679 missing values
+Product Description: 180519 missing values
+
+Dataset statistics (numeric columns):
+--------------------------------------------------------------------------------
+       Days for shipping (real)  Days for shipment (scheduled)  ...  Product Price  Product Status
+count             180519.000000                  180519.000000  ...  180519.000000        180519.0
+mean                   3.497654                       2.931847  ...     141.232550             0.0
+std                    1.623722                       1.374449  ...     139.732492             0.0
+min                    0.000000                       0.000000  ...       9.990000             0.0
+25%                    2.000000                       2.000000  ...      50.000000             0.0
+50%                    3.000000                       4.000000  ...      59.990002             0.0
+75%                    5.000000                       4.000000  ...     199.990005             0.0
+max                    6.000000                       4.000000  ...    1999.989990             0.0
+
+[8 rows x 29 columns]
